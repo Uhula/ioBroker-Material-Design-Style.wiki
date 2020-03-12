@@ -1,4 +1,4 @@
 In diesem Wiki werden Dokumentationen und Vorlagen zur Nutzung des Material Design CSS - Styles für ioBroker angeboten.
 
-3. [Vorlagen](../wiki/3.1-MduiLogIOBroker)  
+3. [Vorlagen](../wiki/3-Vorlagen)
 
